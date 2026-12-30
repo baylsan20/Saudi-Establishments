@@ -94,11 +94,11 @@ saudi-establishments-data-analysis/
 ├── requirements.txt
 ├── Establishments_Analysis.ipynb
 ├── data/
-│   └── (add the cleaned dataset only if you have permission to share it)
+│  
 ├── images/
-│   └── (add your screenshots and analysis charts)
+│   
 └── database/
-    └── Saudi_Establishments_DW.mwb
+    └── Saudi_Establishments_Open_Data_Platform
 ```
 
 ## Author
